@@ -21,24 +21,18 @@ Although Ubuntu 22.04 is supported in Jetpack 6, it is not compatible with Jetso
    source /opt/ros/foxy/setup.bash
    ```
 
-2. **Navigate to Your Workspace**: Assuming the repository is a ROS package, you should navigate to the root of your workspace where the package is located. If it’s not already set up as a workspace, you might need to create one. For instance:
-   ```bash
-   mkdir -p ~/ros_workspace/src
-   cd ~/ros_workspace/src
-   ```
-
-3. **Build the Workspace**: Use `colcon`, the build tool recommended for ROS 2, to compile your package:
+2. **Build the Workspace**: Use `colcon`, the build tool recommended for ROS 2, to compile your package:
    ```bash
    cd ~/ros_workspace
    colcon build
    ```
 
-4. **Source the Local Workspace**: After building, you need to source the local workspace to make ROS aware of the new packages:
+3. **Source the Local Workspace**: After building, you need to source the local workspace to make ROS aware of the new packages:
    ```bash
    source ~/ros_workspace/install/setup.bash
    ```
 
-5. **Run the ROS Node**: Finally, you can run a node from the ROS package. Assuming the package contains a node called `my_node`, you would start it with:
+4. **Run the ROS Node**: Finally, you can run a node from the ROS package. Assuming the package contains a node called `my_node`, you would start it with:
    ```bash
    ros2 run <package_name> my_node
    ```
