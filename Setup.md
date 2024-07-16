@@ -1,1 +1,6 @@
-This page will contain the setup of the MSP-Humanoid-IDA
+# Platform
+Jetson Xavier and Raspberry Pi
+
+# Requirements
+Python >= 3.8
+ROS Foxy
