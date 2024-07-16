@@ -11,7 +11,7 @@
 Although Ubuntu 22.04 is supported in Jetpack 6, it is not compatible with Jetson Xavier. Therefore, for systems running Ubuntu 20.04, ROS Foxy is the recommended version.
 
 # How to use this repository
-0. **Clone it locally
+0. **Clone it locally**: 
    ```bash
    git clone https://github.com/HenrikHao-MSP/MSP-Humanoid-IDA.git
    ```
