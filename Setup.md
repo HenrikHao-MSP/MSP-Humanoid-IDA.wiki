@@ -12,7 +12,9 @@ Although Ubuntu 22.04 is supported in Jetpack 6, it is not compatible with Jetso
 
 # How to use this repository
 0. **Clone it locally
-`git clone https://github.com/HenrikHao-MSP/MSP-Humanoid-IDA.git`
+   ```bash
+   git clone https://github.com/HenrikHao-MSP/MSP-Humanoid-IDA.git
+   ```
 
 1. **Source the ROS Setup Script**: Ensure ROS Foxy is sourced in your terminal session. This can be done using:
    ```bash
