@@ -39,4 +39,7 @@ Although Ubuntu 22.04 is supported in Jetpack 6, it is not compatible with Jetso
 
 Here `<package_name>` is the name of the ROS package you have cloned, and `my_node` is the name of the executable you want to run. You can find the package name and executable names in the `package.xml` and `CMakeLists.txt` files of your ROS package.
 
+# Communications between nodes
+For communication between different components, please go through https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html
+
 ---
