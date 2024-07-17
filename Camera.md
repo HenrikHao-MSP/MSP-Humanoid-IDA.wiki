@@ -1,1 +1,2 @@
-Placeholder for camera
+# Camera models
+OAK-D series
