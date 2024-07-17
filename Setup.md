@@ -21,7 +21,7 @@ Although Ubuntu 22.04 is supported in Jetpack 6, it is not compatible with Jetso
    source /opt/ros/foxy/setup.bash
    ```
 
-2. **Build the Workspace**: Use `colcon`, the build tool recommended for ROS 2, to compile your package:
+2. **Build the Workspace**: Use `colcon`, the build tool recommended for ROS 2, to compile your package (Note: Everytime making changes to the code, colcon build):
    ```bash
    cd ~/ros_workspace
    colcon build
